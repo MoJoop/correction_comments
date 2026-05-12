@@ -1,0 +1,36 @@
+# Donnees BCEAO confidentielles - NE JAMAIS COMMITER
+data/
+*.csv
+*.dta
+*.xlsx
+plan_corrections*.csv
+labels_*.json
+values_*.json
+backups/
+
+# Secrets Streamlit Cloud
+.streamlit/secrets.toml
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.venv/
+env/
+venv/
+.pytest_cache/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# Logs
+*.log
+logs/
+
+# Test artifacts
+_test_*
+_inspect_*
